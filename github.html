@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="bg" class="dark">
+<head>
+ <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Костадин - Интерактивно Портфолио | INFORCE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">K</span>
+        <span>Портфолио</span>
+      </a>
+
+      <div id="navLinks" class="nav-links">
+        <a href="index.html" class="nav-link">Начало</a>
+        <a href="projects.html" class="nav-link">Проекти</a>
+        <a href="github.html" class="nav-link active">GitHub API</a>
+      </div>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" title="Смяна на тема">
+          <i id="themeIcon" class="fas fa-sun"></i>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" title="Меню">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Основно съдържание -->
+  <main class="container">
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h1 class="section-title">
+            <i class="fab fa-github"></i> GitHub Репозитории (REST API)
+          </h1>
+          <p class="section-subtitle">Динамично зареждане на публични репозитории чрез GitHub REST API</p>
+        </div>
+      </div>
+
+      <!-- Поле за зареждане на потребител + филтриране -->
+      <div class="input-row">
+        <input type="text" id="usernameInput" class="text-input" placeholder="Въведи GitHub потребителско име...">
+        <button id="loadReposBtn" class="btn-primary">
+          <i class="fas fa-sync-alt"></i> Зареди
+        </button>
+      </div>
+
+      <!-- Състояние (Loading / Error) -->
+      <div id="apiStatus"></div>
+
+      <!-- Списък с репозитории от API -->
+      <div id="reposGrid" class="grid-cards"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Костадин Трендафилов • INFORCE Internship Assessment
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/github.js"></script>
+</body>
+</html>

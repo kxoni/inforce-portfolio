@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="bg" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Костадин - Интерактивно Портфолио | INFORCE</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <span class="brand-logo">K</span>
+        <span>Портфолио</span>
+      </a>
+
+      <div id="navLinks" class="nav-links">
+        <a href="index.html" class="nav-link active">Начало</a>
+        <a href="projects.html" class="nav-link">Проекти</a>
+        <a href="github.html" class="nav-link">GitHub API</a>
+      </div>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" title="Смяна на тема">
+          <i id="themeIcon" class="fas fa-sun"></i>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" title="Меню">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Основно съдържание -->
+  <main class="container">
+
+    <!-- Герой секция / Представяне -->
+    <section class="card hero">
+      <div class="avatar">
+        <i class="fas fa-user-astronaut"></i>
+      </div>
+      <div class="hero-content">
+        <h1>Здравейте, аз съм Костадин Трендафилов 👋</h1>
+        <p>
+          Кандидат за стажантската програма на <strong>INFORCE</strong>. Имам опит със <strong>C#</strong> и обектно-ориентираното програмиране, а сега пренасям тази логика в уеб разработката с отделена структура на HTML, CSS и JavaScript.
+        </p>
+        <div class="badges">
+          <span class="badge"><i class="fab fa-html5"></i> HTML5</span>
+          <span class="badge"><i class="fab fa-css3-alt"></i> CSS3</span>
+          <span class="badge"><i class="fab fa-js"></i> JavaScript</span>
+          <span class="badge"><i class="fas fa-code"></i> C# &amp; OOP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Интерактивен учебен план -->
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="section-title">
+            <i class="fas fa-list-check"></i> Интерактивен учебен план
+          </h2>
+          <p class="section-subtitle">Проследяване на целите за стажа в INFORCE</p>
+        </div>
+
+        <div class="filter-group">
+          <button data-filter="all" class="filter-btn active">Всички</button>
+          <button data-filter="active" class="filter-btn">Активни</button>
+          <button data-filter="completed" class="filter-btn">Завършени</button>
+        </div>
+      </div>
+
+      <!-- Прогрес бар -->
+      <div class="progress-wrapper">
+        <div class="progress-header">
+          <span>Общ напредък</span>
+          <span id="progressText" class="progress-percent">0%</span>
+        </div>
+        <div class="progress-track">
+          <div id="progressBar" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <!-- Добавяне на цел -->
+      <div class="input-row">
+        <input type="text" id="goalInput" class="text-input" placeholder="Добави нова цел за учене...">
+        <button id="addGoalBtn" class="btn-primary">
+          <i class="fas fa-plus"></i> Добави
+        </button>
+      </div>
+
+      <!-- Списък с цели -->
+      <div id="goalsList" class="goals-list"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    Костадин Трендафилов • INFORCE Internship Assessment
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/goals.js"></script>
+</body>
+</html>
