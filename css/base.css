@@ -76,37 +76,9 @@ a {
 }
 
 @media (max-width: 768px) {
-  .hero {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .badges {
-    justify-content: center;
-  }
-
-  .mobile-menu-btn {
-    display: flex;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 64px;
-    left: 0;
-    right: 0;
-    background-color: var(--bg-card);
-    border-bottom: 1px solid var(--border-color);
-    flex-direction: column;
-    padding: 1rem;
-    align-items: stretch;
-  }
-
-  .nav-links.open {
-    display: flex;
-  }
-
-  .input-row {
-    flex-direction: column;
-  }
+  .hero { flex-direction: column; text-align: center; }
+  .badges { justify-content: center; }
+  .mobile-menu-btn { display: none; }
+  .nav-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; }
+  .input-row { flex-direction: column; }
 }
